@@ -1,0 +1,17 @@
+h1 {
+    color: blue;
+    text-align: center;
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.imagens {
+    text-align: center;
+}
+p {
+    font-size: 25px;
+}
+
+body {
+    background-color: #577857;
+}
